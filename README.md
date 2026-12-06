@@ -201,7 +201,11 @@ public class MuhammedAk extends ComputerEngineer {
 
 ### ✍️ Latest Blog Posts
 
-<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:START -->- 📝 [Birimler, veri kalıcılığı ve Compose](https://blog.arkendro.com/yazi/birimler-veri-kaliciligi-ve-compose) <sub>· 03.12.2026</sub>
+- 📝 [Yönlendirme: tabloyu okumak ve yolu izlemek](https://blog.arkendro.com/yazi/yonlendirme-tabloyu-okumak-ve-yolu-izlemek) <sub>· 03.12.2026</sub>
+- 📝 [Risk işleme ve Uygulanabilirlik Bildirgesi &lpar;madde 6.1.3&rpar;: 93 kontrolün 93&#39;ü uygulanabilir olamaz](https://blog.arkendro.com/yazi/risk-isleme-ve-uygulanabilirlik-bildirgesi-madde-6-1-3-93-kontrolun-93u-uygulanabilir-olamaz) <sub>· 02.12.2026</sub>
+- 📝 [Risk değerlendirme yöntemi &lpar;madde 6.1.2&rpar;: aynı riske iki farklı puan](https://blog.arkendro.com/yazi/risk-degerlendirme-yontemi-madde-6-1-2-ayni-riske-iki-farkli-puan) <sub>· 01.12.2026</sub>
+- 📝 [Kimlik avı e-postasını incelemek: başlıklar, SPF, DKIM, DMARC](https://blog.arkendro.com/yazi/kimlik-avi-e-postasini-incelemek-basliklar-spf-dkim-dmarc) <sub>· 01.12.2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://blog.arkendro.com/">➡️ All posts</a></p>
