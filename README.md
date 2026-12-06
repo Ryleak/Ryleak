@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  📍 Ankara, Türkiye &nbsp;&nbsp;•&nbsp;&nbsp; ✍️ <a href="https://blog.arkendro.com/">blog.arkendro.com</a> &nbsp;&nbsp;•&nbsp;&nbsp; <img src="https://komarev.com/ghpvc/?username=Ryleak&style=flat-square&color=38bdf8&label=profile+views" alt="Profile views" align="center"/>
+  📍 Ankara, Türkiye &nbsp;&nbsp;•&nbsp;&nbsp; ✍️ <a href="https://blog.arkendro.com/">blog.arkendro.com</a>
 </p>
 
 ---
