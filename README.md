@@ -8,6 +8,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/📍_Ankara,_Türkiye-0b1020?style=for-the-badge" alt="Location"/>
+  <a href="https://www.linkedin.com/in/muhammed-ak-78615b152/"><img src="https://img.shields.io/badge/LinkedIn-Muhammed_AK-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://blog.arkendro.com/"><img src="https://img.shields.io/badge/Blog-blog.arkendro.com-FF5722?style=for-the-badge&logo=rss&logoColor=white" alt="Blog"/></a>
   <a href="mailto:aakmuhammedd@gmail.com"><img src="https://img.shields.io/badge/Email-aakmuhammedd%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://komarev.com/ghpvc/?username=Ryleak&style=for-the-badge&color=38bdf8&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
@@ -37,6 +39,7 @@ public class MuhammedAk extends ComputerEngineer {
 - 🛡️ I manage IT infrastructure, **disaster recovery** and **cybersecurity** for a headquarters + **14 regional sites**.
 - 📋 I coordinate **ISO 27001**, **CBDDO Information & Communication Security Guide** and **KVKK** compliance & audit processes.
 - 🔬 Master's research: **Web Application Firewalls (WAF)**.
+- ✍️ I write about code, servers and life on my blog → **[blog.arkendro.com](https://blog.arkendro.com/)**
 
 ---
 
@@ -181,7 +184,27 @@ public class MuhammedAk extends ComputerEngineer {
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>✍️ <a href="https://blog.arkendro.com/">blog.arkendro.com</a> <sub>personal blog</sub></h4>
+      <p><i>"Kod, sunucu ve hayat."</i> — my self-built personal blog with an RSS feed, where I share notes on software development, servers and infrastructure.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+        <img src="https://img.shields.io/badge/RSS-FFA500?style=flat-square&logo=rss&logoColor=white"/>
+      </p>
+      <a href="https://blog.arkendro.com/"><img src="https://img.shields.io/badge/▶_Read_the_Blog-FF5722?style=for-the-badge"/></a>
+    </td>
+  </tr>
 </table>
+
+---
+
+### ✍️ Latest Blog Posts
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+<p align="right"><a href="https://blog.arkendro.com/">➡️ All posts</a></p>
 
 ---
 
