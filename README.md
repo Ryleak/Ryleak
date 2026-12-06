@@ -7,11 +7,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/📍_Ankara,_Türkiye-0b1020?style=for-the-badge" alt="Location"/>
-  <a href="https://www.linkedin.com/in/muhammed-ak-78615b152/"><img src="https://img.shields.io/badge/LinkedIn-Muhammed_AK-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://blog.arkendro.com/"><img src="https://img.shields.io/badge/Blog-blog.arkendro.com-FF5722?style=for-the-badge&logo=rss&logoColor=white" alt="Blog"/></a>
-  <a href="mailto:aakmuhammedd@gmail.com"><img src="https://img.shields.io/badge/Email-aakmuhammedd%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Ryleak&style=for-the-badge&color=38bdf8&label=PROFILE+VIEWS" alt="Profile views"/>
+  <a href="https://www.linkedin.com/in/muhammed-ak-78615b152/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;&nbsp;
+  <a href="https://blog.arkendro.com/"><img src="https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=rss&logoColor=white" alt="Blog"/></a>&nbsp;&nbsp;
+  <a href="mailto:aakmuhammedd@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
+
+<p align="center">
+  📍 Ankara, Türkiye &nbsp;&nbsp;•&nbsp;&nbsp; ✍️ <a href="https://blog.arkendro.com/">blog.arkendro.com</a> &nbsp;&nbsp;•&nbsp;&nbsp; <img src="https://komarev.com/ghpvc/?username=Ryleak&style=flat-square&color=38bdf8&label=profile+views" alt="Profile views" align="center"/>
 </p>
 
 ---
