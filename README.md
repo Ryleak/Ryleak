@@ -127,6 +127,20 @@ public class MuhammedAk extends ComputerEngineer {
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h4>🧭 <a href="https://github.com/Ryleak/ubigo">Ubigo</a> <sub>Ankara discovery site</sub></h4>
+      <p><b>"Ankara'da bugün ne yapsak?"</b> — one place for food, coffee, nightlife, events, cinema, routes and day trips in Ankara, with a step-by-step <b>plan builder</b>. No ads, no sign-up, no backend: data lives in the repo as JSON and is refreshed daily by GitHub Actions. Installable PWA, works offline.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Preact-673AB8?style=flat-square&logo=preact&logoColor=white"/>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+        <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Zero_ads_·_Zero_sign--up-111827?style=flat-square"/>
+      </p>
+      <a href="https://ryleak.github.io/ubigo/"><img src="https://img.shields.io/badge/▶_Live_Site-38BDF8?style=for-the-badge"/></a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4>📸 <a href="https://github.com/Ryleak/insta-web">insta-web</a></h4>
       <p>Free, <b>100% local</b> Instagram follow manager: live non-followers scanner, safe delayed unfollower (Chrome/Edge extension) and ZIP archive viewer. TR / EN.</p>
