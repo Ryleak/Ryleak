@@ -163,44 +163,6 @@ public class MuhammedAk extends ComputerEngineer {
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🏢 ESK ERP Platform <sub>🔒 enterprise</sub></h4>
-      <p>Next-generation ERP for the Meat and Milk Board, built with <b>Spring Boot + React</b> and running side by side with the legacy system for a gradual, safe migration.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🛡️ BİGR Compliance &amp; Audit Platform <sub>🔒 enterprise</sub></h4>
-      <p>ERP and audit platform for the national <b>Information &amp; Communication Security Guide (CBDDO)</b>: control tracking, audits and compliance reporting.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white"/>
-        <img src="https://img.shields.io/badge/GRC-2E7D32?style=flat-square"/>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🔬 WAF Research <sub>🎓 M.Sc. thesis</sub></h4>
-      <p>Master's thesis at Gazi University on <b>Web Application Firewalls</b> and protecting web applications against modern attacks.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Web_Security-B22222?style=flat-square"/>
-        <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>📱 English Learning App <sub>🚧 in progress</sub></h4>
-      <p>Cross-platform <b>iOS / Android</b> app that turns the eng-study method into daily, measurable practice with level assessment and progress tracking.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
-      </p>
-    </td>
-  </tr>
-  <tr>
     <td colspan="2" valign="top">
       <h4>✍️ <a href="https://blog.arkendro.com/">blog.arkendro.com</a> <sub>personal blog</sub></h4>
       <p><i>"Kod, sunucu ve hayat."</i> — my self-built personal blog with an RSS feed, where I share notes on software development, servers and infrastructure.</p>
