@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+enterprise+ERP+systems+with+Java+%26+Spring;Securing+infrastructure+across+15+locations;ISO+27001%3A2022+Lead+Auditor+%F0%9F%9B%A1%EF%B8%8F;M.Sc.+student+%40+Gazi+University+%F0%9F%8E%93" alt="Typing SVG"/></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+enterprise+ERP+systems+with+Java+%26+Spring;Securing+infrastructure+and+shipping+secure+software;ISO+27001%3A2022+Lead+Auditor+%F0%9F%9B%A1%EF%B8%8F;M.Sc.+student+%40+Gazi+University+%F0%9F%8E%93" alt="Typing SVG"/></a>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 public class MuhammedAk extends ComputerEngineer {
 
     String   location   = "Ankara, Türkiye";
-    String   currently  = "Computer Engineer @ Ministry of Agriculture and Forestry (ESK)";
+    String   currently  = "Computer Engineer";
     String[] roles      = { "Full-Stack Java Developer", "Business Analyst", "SecOps & Infrastructure" };
     String[] education  = { "M.Sc. Computer Eng. @ Gazi University (ongoing)",
                             "B.Sc. Computer Eng. @ Konya Technical University — High Honors (3.54)" };
@@ -38,9 +38,8 @@ public class MuhammedAk extends ComputerEngineer {
 ```
 
 - 🏗️ Since **2021** I build and maintain **Java-based enterprise ERP** systems (accounting, HR, production, inventory, marketing).
-- 🛡️ I manage IT infrastructure, **disaster recovery** and **cybersecurity** for a headquarters + **14 regional sites**.
+- 🛡️ I manage IT infrastructure, **disaster recovery** and **cybersecurity**.
 - 📋 I coordinate **ISO 27001**, **CBDDO Information & Communication Security Guide** and **KVKK** compliance & audit processes.
-- 🔬 Master's research: **Web Application Firewalls (WAF)**.
 - ✍️ I write about code, servers and life on my blog → **[blog.arkendro.com](https://blog.arkendro.com/)**
 
 ---
@@ -138,6 +137,7 @@ public class MuhammedAk extends ComputerEngineer {
         <img src="https://img.shields.io/badge/Zero_ads_·_Zero_sign--up-111827?style=flat-square"/>
       </p>
       <a href="https://ryleak.github.io/ubigo/"><img src="https://img.shields.io/badge/▶_Live_Site-38BDF8?style=for-the-badge"/></a>
+      <a href="https://github.com/Ryleak/ubigo"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
     </td>
   </tr>
   <tr>
@@ -194,10 +194,10 @@ public class MuhammedAk extends ComputerEngineer {
 
 | Period | Role | Organization | Highlights |
 |:--|:--|:--|:--|
-| **Dec 2024 – Present** | Computer Engineer | 🇹🇷 Ministry of Agriculture and Forestry — ESK | IT infrastructure, DR & network ops for HQ + 14 regions · Firewall, WAF, NAC, SIEM, DLP, PAM · ISO 27001 / CBDDO / KVKK |
+| **Dec 2024 – Present** | Computer Engineer | 🇹🇷 Public sector | IT infrastructure, DR & network ops · Firewall, WAF, NAC, SIEM, DLP, PAM · ISO 27001 / CBDDO / KVKK |
 | **Jun 2024 – Dec 2024** | Computer Engineer | ⛽ BOTAŞ | Migration of a Java 1.8 Swing ERP to **SAP** |
 | **May 2024 – Jun 2024** | Software Engineer | 🛢️ Turkish Petroleum (TPAO) | Java ERP development · Spring Boot, Struts, Hibernate, React, Docker, K8s |
-| **Feb 2021 – May 2024** | Computer Engineer | 🇹🇷 Ministry of Agriculture and Forestry — ESK | Full-stack Java ERP (Spring, PrimeFaces, Oracle, Jasper) · ISO 27001 coordination |
+| **Feb 2021 – May 2024** | Computer Engineer | 🇹🇷 Public sector | Full-stack Java ERP (Spring, PrimeFaces, Oracle, Jasper) · ISO 27001 coordination |
 | **Jul 2019 – Aug 2019** | Intern Engineer | 📡 BTK (ICTA) | Java-based mobile application |
 
 ### 🎓 Education &amp; Certifications
