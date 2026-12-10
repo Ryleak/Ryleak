@@ -180,12 +180,11 @@ public class MuhammedAk extends ComputerEngineer {
 ### ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- 📝 [CVE, CVSS ve yama yönetimi](https://blog.arkendro.com/yazi/cve-cvss-ve-yama-yonetimi) <sub>· 10.12.2026</sub>
+- 📝 [DHCP: adresi kim veriyor](https://blog.arkendro.com/yazi/dhcp-adresi-kim-veriyor) <sub>· 10.12.2026</sub>
 - 📝 [Üretimde Docker: sağlık, yeniden başlatma, log, sertleştirme](https://blog.arkendro.com/yazi/uretimde-docker-saglik-yeniden-baslatma-log-sertlestirme) <sub>· 08.12.2026</sub>
 - 📝 [Kendi ağını tanımak: laboratuvarda nmap](https://blog.arkendro.com/yazi/kendi-agini-tanimak-laboratuvarda-nmap) <sub>· 08.12.2026</sub>
-- 📝 [Birimler, veri kalıcılığı ve Compose](https://blog.arkendro.com/yazi/birimler-veri-kaliciligi-ve-compose) <sub>· 03.12.2026</sub>
-- 📝 [Yönlendirme: tabloyu okumak ve yolu izlemek](https://blog.arkendro.com/yazi/yonlendirme-tabloyu-okumak-ve-yolu-izlemek) <sub>· 03.12.2026</sub>
-- 📝 [Risk işleme ve Uygulanabilirlik Bildirgesi (madde 6.1.3): 93 kontrolün 93'ü uygulanabilir olamaz](https://blog.arkendro.com/yazi/risk-isleme-ve-uygulanabilirlik-bildirgesi-madde-6-1-3-93-kontrolun-93u-uygulanabilir-olamaz) <sub>· 02.12.2026</sub>
-<!-- BLOG-POST-LIST:END -->
+- 📝 [Birimler, veri kalıcılığı ve Compose](https://blog.arkendro.com/yazi/birimler-veri-kaliciligi-ve-compose) <sub>· 03.12.2026</sub><!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://blog.arkendro.com/">➡️ All posts</a></p>
 
