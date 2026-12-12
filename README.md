@@ -180,11 +180,11 @@ public class MuhammedAk extends ComputerEngineer {
 ### ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- 📝 [İçerik modeli: taslak, yayın ve arka plan işi olmadan zamanlı yayın](https://blog.arkendro.com/yazi/icerik-modeli-taslak-yayin-ve-arka-plan-isi-olmadan-zamanli-yayin) <sub>· 12.12.2026</sub>
+- 📝 [Ek A 2022: 93 kontrol, 4 tema](https://blog.arkendro.com/yazi/ek-a-2022-93-kontrol-4-tema) <sub>· 11.12.2026</sub>
 - 📝 [&quot;Web güvenliği 1: OWASP Top 10 ve SQL enjeksiyonu&quot;](https://blog.arkendro.com/yazi/web-guvenligi-1-owasp-top-10-ve-sql-enjeksiyonu) <sub>· 11.12.2026</sub>
 - 📝 [CVE, CVSS ve yama yönetimi](https://blog.arkendro.com/yazi/cve-cvss-ve-yama-yonetimi) <sub>· 10.12.2026</sub>
-- 📝 [DHCP: adresi kim veriyor](https://blog.arkendro.com/yazi/dhcp-adresi-kim-veriyor) <sub>· 10.12.2026</sub>
-- 📝 [Üretimde Docker: sağlık, yeniden başlatma, log, sertleştirme](https://blog.arkendro.com/yazi/uretimde-docker-saglik-yeniden-baslatma-log-sertlestirme) <sub>· 08.12.2026</sub>
-- 📝 [Kendi ağını tanımak: laboratuvarda nmap](https://blog.arkendro.com/yazi/kendi-agini-tanimak-laboratuvarda-nmap) <sub>· 08.12.2026</sub><!-- BLOG-POST-LIST:END -->
+- 📝 [DHCP: adresi kim veriyor](https://blog.arkendro.com/yazi/dhcp-adresi-kim-veriyor) <sub>· 10.12.2026</sub><!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://blog.arkendro.com/">➡️ All posts</a></p>
 
