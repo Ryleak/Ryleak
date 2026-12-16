@@ -180,11 +180,11 @@ public class MuhammedAk extends ComputerEngineer {
 ### ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- 📝 [DNS: bir sorgunun yolculuğu](https://blog.arkendro.com/yazi/dns-bir-sorgunun-yolculugu) <sub>· 15.12.2026</sub>
+- 📝 [Web güvenliği 2: XSS ve içerik güvenlik politikası](https://blog.arkendro.com/yazi/web-guvenligi-2-xss-ve-icerik-guvenlik-politikasi) <sub>· 15.12.2026</sub>
 - 📝 [Dokümantasyon: zorunlu olanlar ve yeterli uzunluk](https://blog.arkendro.com/yazi/dokumantasyon-zorunlu-olanlar-ve-yeterli-uzunluk) <sub>· 13.12.2026</sub>
 - 📝 [İçerik modeli: taslak, yayın ve arka plan işi olmadan zamanlı yayın](https://blog.arkendro.com/yazi/icerik-modeli-taslak-yayin-ve-arka-plan-isi-olmadan-zamanli-yayin) <sub>· 12.12.2026</sub>
-- 📝 [Ek A 2022: 93 kontrol, 4 tema](https://blog.arkendro.com/yazi/ek-a-2022-93-kontrol-4-tema) <sub>· 11.12.2026</sub>
-- 📝 [&quot;Web güvenliği 1: OWASP Top 10 ve SQL enjeksiyonu&quot;](https://blog.arkendro.com/yazi/web-guvenligi-1-owasp-top-10-ve-sql-enjeksiyonu) <sub>· 11.12.2026</sub>
-- 📝 [CVE, CVSS ve yama yönetimi](https://blog.arkendro.com/yazi/cve-cvss-ve-yama-yonetimi) <sub>· 10.12.2026</sub><!-- BLOG-POST-LIST:END -->
+- 📝 [Ek A 2022: 93 kontrol, 4 tema](https://blog.arkendro.com/yazi/ek-a-2022-93-kontrol-4-tema) <sub>· 11.12.2026</sub><!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://blog.arkendro.com/">➡️ All posts</a></p>
 
