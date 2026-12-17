@@ -180,11 +180,11 @@ public class MuhammedAk extends ComputerEngineer {
 ### ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- 📝 [Tasarım sistemi ve erişilebilirlik: kontrastı testle sabitlemek](https://blog.arkendro.com/yazi/tasarim-sistemi-ve-erisilebilirlik-kontrasti-testle-sabitlemek) <sub>· 17.12.2026</sub>
 - 📝 [TCP: el sıkışma, pencere, yeniden iletim](https://blog.arkendro.com/yazi/tcp-el-sikisma-pencere-yeniden-iletim) <sub>· 17.12.2026</sub>
 - 📝 [Farkındalık ve eğitim &lpar;madde 7.2–7.3&rpar;: katılım listesi neyi kanıtlamaz](https://blog.arkendro.com/yazi/farkindalik-ve-egitim-madde-7-2-7-3-katilim-listesi-neyi-kanitlamaz) <sub>· 16.12.2026</sub>
 - 📝 [DNS: bir sorgunun yolculuğu](https://blog.arkendro.com/yazi/dns-bir-sorgunun-yolculugu) <sub>· 15.12.2026</sub>
-- 📝 [Web güvenliği 2: XSS ve içerik güvenlik politikası](https://blog.arkendro.com/yazi/web-guvenligi-2-xss-ve-icerik-guvenlik-politikasi) <sub>· 15.12.2026</sub>
-- 📝 [Dokümantasyon: zorunlu olanlar ve yeterli uzunluk](https://blog.arkendro.com/yazi/dokumantasyon-zorunlu-olanlar-ve-yeterli-uzunluk) <sub>· 13.12.2026</sub><!-- BLOG-POST-LIST:END -->
+- 📝 [Web güvenliği 2: XSS ve içerik güvenlik politikası](https://blog.arkendro.com/yazi/web-guvenligi-2-xss-ve-icerik-guvenlik-politikasi) <sub>· 15.12.2026</sub><!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://blog.arkendro.com/">➡️ All posts</a></p>
 
