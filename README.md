@@ -180,11 +180,11 @@ public class MuhammedAk extends ComputerEngineer {
 ### ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- 📝 [Medya: dosya türü ilk baytlarda, video parçalar hâlinde](https://blog.arkendro.com/yazi/medya-dosya-turu-ilk-baytlarda-video-parcalar-halinde) <sub>· 19.12.2026</sub>
 - 📝 [Okuma sayfaları ve kod vurgulama: nonce varsa statik sayfa yok](https://blog.arkendro.com/yazi/okuma-sayfalari-ve-kod-vurgulama-nonce-varsa-statik-sayfa-yok) <sub>· 18.12.2026</sub>
 - 📝 [Log ve tespit: bir saldırı loglarda nasıl görünür](https://blog.arkendro.com/yazi/log-ve-tespit-bir-saldiri-loglarda-nasil-gorunur) <sub>· 18.12.2026</sub>
 - 📝 [Tasarım sistemi ve erişilebilirlik: kontrastı testle sabitlemek](https://blog.arkendro.com/yazi/tasarim-sistemi-ve-erisilebilirlik-kontrasti-testle-sabitlemek) <sub>· 17.12.2026</sub>
-- 📝 [TCP: el sıkışma, pencere, yeniden iletim](https://blog.arkendro.com/yazi/tcp-el-sikisma-pencere-yeniden-iletim) <sub>· 17.12.2026</sub>
-- 📝 [Farkındalık ve eğitim &lpar;madde 7.2–7.3&rpar;: katılım listesi neyi kanıtlamaz](https://blog.arkendro.com/yazi/farkindalik-ve-egitim-madde-7-2-7-3-katilim-listesi-neyi-kanitlamaz) <sub>· 16.12.2026</sub><!-- BLOG-POST-LIST:END -->
+- 📝 [TCP: el sıkışma, pencere, yeniden iletim](https://blog.arkendro.com/yazi/tcp-el-sikisma-pencere-yeniden-iletim) <sub>· 17.12.2026</sub><!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://blog.arkendro.com/">➡️ All posts</a></p>
 
