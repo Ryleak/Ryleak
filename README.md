@@ -180,11 +180,11 @@ public class MuhammedAk extends ComputerEngineer {
 ### ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- 📝 [14 günlük cayma hakkı: kutusu açılmış telefon da iade edilir](https://blog.arkendro.com/yazi/14-gunluk-cayma-hakki-kutusu-acilmis-telefon-da-iade-edilir) <sub>· 19.12.2026</sub>
-- 📝 [Medya: dosya türü ilk baytlarda, video parçalar hâlinde](https://blog.arkendro.com/yazi/medya-dosya-turu-ilk-baytlarda-video-parcalar-halinde) <sub>· 19.12.2026</sub>
-- 📝 [Okuma sayfaları ve kod vurgulama: nonce varsa statik sayfa yok](https://blog.arkendro.com/yazi/okuma-sayfalari-ve-kod-vurgulama-nonce-varsa-statik-sayfa-yok) <sub>· 18.12.2026</sub>
-- 📝 [Log ve tespit: bir saldırı loglarda nasıl görünür](https://blog.arkendro.com/yazi/log-ve-tespit-bir-saldiri-loglarda-nasil-gorunur) <sub>· 18.12.2026</sub>
-- 📝 [Tasarım sistemi ve erişilebilirlik: kontrastı testle sabitlemek](https://blog.arkendro.com/yazi/tasarim-sistemi-ve-erisilebilirlik-kontrasti-testle-sabitlemek) <sub>· 17.12.2026</sub><!-- BLOG-POST-LIST:END -->
+- 📝 [UDP ve ICMP: ping ne zaman yanıltır](https://blog.arkendro.com/yazi/udp-ve-icmp-ping-ne-zaman-yaniltir) <sub>· 27.12.2026</sub>
+- 📝 [İşletim &lpar;madde 8.1&rpar;: ayrılan çalışanın hesabı üç ay açık kalırsa](https://blog.arkendro.com/yazi/isletim-madde-8-1-ayrilan-calisanin-hesabi-uc-ay-acik-kalirsa) <sub>· 27.12.2026</sub>
+- 📝 [Garanti ve ayıplı mal: servise göndermek tek seçenek değil](https://blog.arkendro.com/yazi/garanti-ve-ayipli-mal-servise-gondermek-tek-secenek-degil) <sub>· 26.12.2026</sub>
+- 📝 [Projeler ve özgeçmiş: okur isteğinde dış servise gidilmez](https://blog.arkendro.com/yazi/projeler-ve-ozgecmis-okur-isteginde-dis-servise-gidilmez) <sub>· 26.12.2026</sub>
+- 📝 [14 günlük cayma hakkı: kutusu açılmış telefon da iade edilir](https://blog.arkendro.com/yazi/14-gunluk-cayma-hakki-kutusu-acilmis-telefon-da-iade-edilir) <sub>· 19.12.2026</sub><!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://blog.arkendro.com/">➡️ All posts</a></p>
 
