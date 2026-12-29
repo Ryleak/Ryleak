@@ -180,11 +180,11 @@ public class MuhammedAk extends ComputerEngineer {
 ### ✍️ Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- 📝 [Postgres ile Türkçe arama: iso yazınca neden sonuç çıkmıyor](https://blog.arkendro.com/yazi/postgres-ile-turkce-arama-iso-yazinca-neden-sonuc-cikmiyor) <sub>· 28.12.2026</sub>
 - 📝 [NAT ve port yönlendirme: bu site neden port açmadan yayında](https://blog.arkendro.com/yazi/nat-ve-port-yonlendirme-bu-site-neden-port-acmadan-yayinda) <sub>· 28.12.2026</sub>
 - 📝 [UDP ve ICMP: ping ne zaman yanıltır](https://blog.arkendro.com/yazi/udp-ve-icmp-ping-ne-zaman-yaniltir) <sub>· 27.12.2026</sub>
 - 📝 [İşletim &lpar;madde 8.1&rpar;: ayrılan çalışanın hesabı üç ay açık kalırsa](https://blog.arkendro.com/yazi/isletim-madde-8-1-ayrilan-calisanin-hesabi-uc-ay-acik-kalirsa) <sub>· 27.12.2026</sub>
-- 📝 [Garanti ve ayıplı mal: servise göndermek tek seçenek değil](https://blog.arkendro.com/yazi/garanti-ve-ayipli-mal-servise-gondermek-tek-secenek-degil) <sub>· 26.12.2026</sub>
-- 📝 [Projeler ve özgeçmiş: okur isteğinde dış servise gidilmez](https://blog.arkendro.com/yazi/projeler-ve-ozgecmis-okur-isteginde-dis-servise-gidilmez) <sub>· 26.12.2026</sub><!-- BLOG-POST-LIST:END -->
+- 📝 [Garanti ve ayıplı mal: servise göndermek tek seçenek değil](https://blog.arkendro.com/yazi/garanti-ve-ayipli-mal-servise-gondermek-tek-secenek-degil) <sub>· 26.12.2026</sub><!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://blog.arkendro.com/">➡️ All posts</a></p>
 
